@@ -12,3 +12,5 @@
 * If a screen flashes and then disappears, make sure you selected the right port and that no other processes are currently using that port (or data visualizer window is open)
 * Use the "data visualizer" option in the tools menu to communicate through the UART interface with the device (find the proper port number from available connected devices in order to open it)
 
+
+(If anything doesn't work send me an email (ofrim<at>ualberta.ca). I wrote this without access to Atmel Studio to confirm that it works as I said it should.)
